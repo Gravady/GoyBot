@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\0fa3bd5bfff8143dcd7c4946fe2d3b0c\json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\3d815842dbfbaabc0e5b402d68e2ee0e\json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\cc2afdadda7043cc8d636189b1a9c359\json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\markar6\source\repos\GoyBot\build\_deps\json-subbuild\CMakeFiles\json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DDD65108-948C-38B6-A4E9-F068575520F0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

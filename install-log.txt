@@ -1,0 +1,723 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260329012454
+Username: THN\markar6
+RunAs User: THN\markar6
+Configuration Name: 
+Machine: 5CD3143V02 (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\WINDOWS\system32\WindowsPowerShell\v1.0\powershell.exe -NoExit -Command & { Import-Module "$env:VSAPPIDDIR\..\Tools\Microsoft.VisualStudio.DevShell.dll"; Enter-VsDevShell -SkipAutomaticLocation -SetDefaultWindowTitle -InstallPath $env:VSAPPIDDIR\..\..\}
+Process ID: 17884
+PSVersion: 5.1.19041.6328
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6328
+BuildVersion: 10.0.19041.6328
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 937ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 712.5ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already installed at C:\opencv
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 765.4ms]
+  Cloning DPP...
+  Configuring DPP...
+  Building DPP Debug...
+PS>TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 643.8ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 557.8ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already installed at C:\opencv
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 708.8ms]
+  Cloning DPP...
+  Configuring DPP...
+  Building DPP Debug...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[OPENCV]
+  Already installed at C:\opencv
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 907.7ms]
+  Removing stale DPP source...
+  Cloning DPP...
+  Clone failed.
+
+================================================
+  Install Summary
+================================================
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(install.ps1): "The variable '$arch' cannot be retrieved because it has not been set."
+C:\Users\markar6\source\repos\GoyBot\install.ps1 : The variable '$arch' cannot be retrieved because it has not been set.
+At line:1 char:1
++ .\install.ps1
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (arch:String) [install.ps1], RuntimeException
+    + FullyQualifiedErrorId : VariableIsUndefined,install.ps1
+C:\Users\markar6\source\repos\GoyBot\install.ps1 : The variable '$arch' cannot be retrieved because it has not been set.
+At line:1 char:1
++ .\install.ps1
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (arch:String) [install.ps1], RuntimeException
+    + FullyQualifiedErrorId : VariableIsUndefined,install.ps1
+
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 783.1ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 1043.1ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already installed at C:\opencv
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 623.5ms]
+  Cloning DPP...
+  Clone failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           FAILED
+================================================
+
+Building CMAKE
+
+[CMAKE] Configuring...
+  Source:    .
+  Build dir: build
+  Type:      Debug
+
+
+[CMAKE] Building...
+
+CMAKE Build finished
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 1180.8ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 586.6ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already installed at C:\opencv
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 585.4ms]
+  Cloning DPP v10.0.35...
+  Configuring DPP v10.0.35...
+  Building DPP Debug...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 755.8ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 638.1ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 501.9ms]
+  Cloning opencv 4.10.0...
+  Cloning opencv_contrib 4.10.0...
+  Configuring OpenCV 4.10.0...
+  Building OpenCV Debug (this will take a while)...
+  Debug build failed.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 985.3ms]
+  Cloning DPP v10.0.35...
+  Configuring DPP v10.0.35...
+  Building DPP Debug...
+  Debug build failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Configuring...
+  Source:    .
+  Build dir: build
+  Type:      Debug
+
+
+[CMAKE] Building...
+
+CMAKE Build finished
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 765.2ms]
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 194.1ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 503.2ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 528ms]
+  Updating opencv source...
+  Updating opencv_contrib source...
+  Configuring OpenCV 4.10.0...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 716.4ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 494ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 554.2ms]
+  Updating opencv source...
+  Updating opencv_contrib source...
+  Configuring OpenCV 4.10.0...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Checking Git connectivity...
+    https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe
+ [OK 726.1ms]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Checking CMake connectivity...
+    https://github.com/Kitware/CMake
+ [OK 743.4ms]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 549.1ms]
+  Removing stale opencv source...
+  Cloning opencv 4.10.0...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 817.3ms]
+  Cloning opencv 4.10.0...
+  opencv_contrib source already present.
+  Configuring OpenCV 4.10.0...
+  Building OpenCV Debug (this will take a while)...
+  Debug build failed.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 964.9ms]
+  DPP source already present.
+  Configuring DPP v10.0.35...
+  Building DPP Debug...
+  Debug build failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Configuring...
+  Source:    .
+  Build dir: build
+  Type:      Debug
+
+ Cmake configure failed.
+False
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Checking OpenCV connectivity...
+    https://github.com/opencv/opencv
+ [OK 699ms]
+  opencv source already present, skipping clone.
+  opencv_contrib source already present, skipping clone.
+  Configuring OpenCV 4.10.0...
+  Building OpenCV Debug (this will take a while)...
+  Debug build failed.
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(install.ps1): "The term 'Install-DPP' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
+C:\Users\markar6\source\repos\GoyBot\install.ps1 : The term 'Install-DPP' is not recognized as the name of a cmdlet, fun
+ction, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path
+ is correct and try again.
+At line:1 char:1
++ .\install.ps1
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Install-DPP:String) [install.ps1], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException,install.ps1
+C:\Users\markar6\source\repos\GoyBot\install.ps1 : The term 'Install-DPP' is not recognized as the name of a cmdlet, function,
+ script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct
+and try again.
+At line:1 char:1
++ .\install.ps1
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Install-DPP:String) [install.ps1], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException,install.ps1
+
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Already built and installed at C:\dpp\install. Skipping DPP build.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Build directory 'build' already exists. Skipping project build.
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Already built and installed at C:\dpp\install. Skipping DPP build.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Build directory 'build' already exists. Skipping project build.
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 977ms]
+  DPP source already present, skipping clone.
+  Configuring DPP v10.0.35...
+  Building DPP Release (this will take a while)...
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 969.2ms]
+  DPP source already present, skipping clone.
+  Configuring DPP v10.0.35...
+  Building DPP Release (this will take a while)...
+  Release build failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Build directory 'build' already exists. Skipping project build.
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 898.3ms]
+  DPP source already present, skipping clone.
+  Configuring DPP v10.0.35...
+  Building DPP Release (this will take a while)...
+  Release build failed.
+PS C:\Users\markar6\source\repos\GoyBot> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 852.9ms]
+  DPP source already present, skipping clone.
+  Configuring DPP v10.0.35...
+  Building DPP Release (this will take a while)...
+  Release build failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Build directory 'build' already exists. Skipping project build.
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+PS C:\Users\markar6\source\repos\GoyBot> .\install.ps1
+Transcript started, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt
+
+================================================
+  GoyBot
+================================================
+
+
+[GIT]
+  Already installed: git version 2.42.0.windows.2
+
+[CMAKE]
+  Already installed: cmake version 3.29.2
+
+[OPENCV]
+  Already built and installed at C:\opencv\install. Skipping OpenCV build.
+
+[DPP]
+  Checking DPP connectivity...
+    https://github.com/brainboxdotcc/DPP
+ [OK 878.1ms]
+  DPP source already present, skipping clone.
+  Configuring DPP v10.0.35...
+  Building DPP Release (this will take a while)...
+  Release build failed.
+
+================================================
+  Install Summary
+================================================
+  Architecture:  x64-windows
+  Git:           OK
+  CMake:         OK
+  OpenCV:        OK
+  DPP:           OK
+================================================
+
+Building CMAKE
+
+[CMAKE] Build directory 'build' already exists. Skipping project build.
+True
+Transcript stopped, output file is C:\Users\markar6\source\repos\GoyBot\install-log.txt

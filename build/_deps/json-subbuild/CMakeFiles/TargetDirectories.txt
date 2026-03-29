@@ -1,0 +1,3 @@
+C:/Users/markar6/source/repos/GoyBot/build/_deps/json-subbuild/CMakeFiles/json-populate.dir
+C:/Users/markar6/source/repos/GoyBot/build/_deps/json-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/markar6/source/repos/GoyBot/build/_deps/json-subbuild/CMakeFiles/ZERO_CHECK.dir

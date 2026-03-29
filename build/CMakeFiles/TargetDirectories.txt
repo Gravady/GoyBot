@@ -1,0 +1,2 @@
+C:/Users/markar6/source/repos/GoyBot/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/markar6/source/repos/GoyBot/build/CMakeFiles/ZERO_CHECK.dir
